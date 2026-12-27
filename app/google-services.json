@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "275888288280",
+    "project_id": "mediscan-30381",
+    "storage_bucket": "mediscan-30381.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:275888288280:android:cd240cf463e1567ef9496d",
+        "android_client_info": {
+          "package_name": "com.example.mediscan"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB6WMxHR9FLGmDPo4gIe07Z6pte274vd0Q"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
